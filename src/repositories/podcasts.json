@@ -1,0 +1,41 @@
+[ 
+{
+    "podcastName": "flow",
+    "episode": "CBUM - Flow #319",
+    "videoId": "pQSuQmUfS30",
+    "categories": [
+        "saude",
+        "fitness"
+    ]
+},
+
+{
+    "podcastName": "flow",
+    "episode": "ALCEU VALENÇA - Flow #579",
+    "videoId": "Ww_Q3EU1rgg",
+    "categories": [
+        "musica",
+        "entreterimento"
+    ]
+}, 
+
+{
+    "podcastName": "flow",
+    "episode": "ALCEU VALENÇA - Flow #579",
+    "videoId": "Ww_Q3EU1rgg",
+    "categories": [
+        "musica",
+        "entreterimento"
+    ]
+},
+
+{
+    "podcastName": "cblol",
+    "episode": "Ilha das Lendas",
+    "videoId": "00000",
+    "categories": [
+        "jogo",
+        "entreterimento"
+    ]
+}
+]
